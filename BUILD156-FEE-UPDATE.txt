@@ -1,0 +1,7 @@
+
+## Build 156 – Shipping Fee Update
+- Hiển thị shipping_fee riêng từng delivery_order (0 là giá trị hợp lệ; thiếu trường hiển thị Chưa xác định). Không thay thế totalPrice hoặc phân bổ tiền công chùm.
+- Assignment: sắp xếp thẻ và nội dung thông báo theo distanceMeters tăng dần, thiếu khoảng cách xếp cuối; giữ thứ tự ID quyết định và gửi Batch cũ. Tổng lựa chọn là tổng shipping_fee riêng và COD; tổng tiền công chùm vẫn hiển thị riêng.
+- Single: shipping fee riêng là giá chính trên thẻ; tiền công xác nhận hiển thị riêng. Footer tổng shipping fee và COD. Giữ nguyên bộ lọc và tiêu chí sắp xếp giá theo tiền công hiện có.
+- Giữ cơ chế Batch cho nút Single/Assignment một hoặc nhiều đơn hợp lệ; không sửa engine, API, ràng buộc chùm hoặc thuật toán Smart Cluster V2.
+- 177/177 kiểm thử Node.js đạt (175 hồi quy + 2 mới); kiểm tra cú pháp JS, bundle byte-identical. Không biên dịch Xcode, không chạy iOS/backend thật. Partial Assignment và nhận riêng đơn thuộc chùm chưa xác minh vẫn khóa.

@@ -1,0 +1,14 @@
+AutoPick Pro v6.6.12 — Build 151 SOURCE PACKAGE
+Basis: uploaded Build 150 Classic source ZIP, commit fdd7ab84ee488e66c0148d018e660c785e148a83
+New behavior: conditional Foody kill on AutoPick cold launch, preserve a verified prior attached Foody PID when still running.
+
+Verification in this environment (Linux):
+- node --check frida-agent.js : PASS
+- node --check Sources/frida-agent-bundle.js : PASS
+- cmp frida-agent.js Sources/frida-agent-bundle.js : PASS
+- node --test --test-concurrency=1 tests/*.test.js : 112 tests passed, 0 failed
+- Xcode iOS native compile: NOT RUN (macOS/Xcode unavailable here)
+- On-device kill/RootHide process identity: NOT TESTED
+
+Use .github/workflows/build.yml on macOS/GitHub Actions for IPA production.
+The ZIP you are reading is full SOURCE, not a signed IPA.

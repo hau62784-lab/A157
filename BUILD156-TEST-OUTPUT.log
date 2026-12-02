@@ -1,0 +1,1195 @@
+TAP version 13
+# PASS all-orders-main-list: all rows, mode dispatch, Cluster selection, stopped-feed refresh, app version 6.6.12 build 128
+# Subtest: tests/all-orders-main-list.test.js
+ok 1 - tests/all-orders-main-list.test.js
+  ---
+  duration_ms: 79.744347
+  type: 'test'
+  ...
+# PASS: assignment, PICK/MPICK request handling, single batch-success summary for unmapped code:0 responses, no local pick history, upload gating by toggle/code/non-empty orders, response chunking and gzip hand-off
+# Subtest: tests/assignment-flow.test.js
+ok 2 - tests/assignment-flow.test.js
+  ---
+  duration_ms: 61.440153
+  type: 'test'
+  ...
+# PASS assignment-history: persistent skip records, paginated history, guarded repick flow and status updates
+# Subtest: tests/assignment-history.test.js
+ok 3 - tests/assignment-history.test.js
+  ---
+  duration_ms: 45.716821
+  type: 'test'
+  ...
+# Subtest: Build148 hotfix restores Build147 assignment popup & background notification wording/spacing
+ok 4 - Build148 hotfix restores Build147 assignment popup & background notification wording/spacing
+  ---
+  duration_ms: 0.992398
+  type: 'test'
+  ...
+# Subtest: Build148 hotfix preserves Build147 Assignment pick/Batch/UNKNOWN line-spacing, Build148 spacing otherwise
+ok 5 - Build148 hotfix preserves Build147 Assignment pick/Batch/UNKNOWN line-spacing, Build148 spacing otherwise
+  ---
+  duration_ms: 0.300692
+  type: 'test'
+  ...
+# PASS batch-notification-ui: tappable foreground notification; detailed per-order data retained in logs
+# Subtest: tests/batch-notification-ui.test.js
+ok 5 - tests/batch-notification-ui.test.js
+  ---
+  duration_ms: 36.908536
+  type: 'test'
+  ...
+# PASS batch-summary: sequential Batch totals, shared Code-only aggregation, mixed outcomes without per-order guessing, timeout/UNKNOWN lock and late-response recovery
+# Subtest: tests/batch-summary.test.js
+ok 6 - tests/batch-summary.test.js
+  ---
+  duration_ms: 51.204498
+  type: 'test'
+  ...
+# build-fix.test.js: PASS
+# Subtest: tests/build-fix.test.js
+ok 7 - tests/build-fix.test.js
+  ---
+  duration_ms: 37.299664
+  type: 'test'
+  ...
+# PASS Build 108 final hardening: strict response correlation, UNKNOWN overlap protection, Foody ETA signal coverage, request latency metrics, Keychain token storage, and final metadata
+# Subtest: tests/build104-final-hardening.test.js
+ok 8 - tests/build104-final-hardening.test.js
+  ---
+  duration_ms: 69.554161
+  type: 'test'
+  ...
+# PASS Build 145: current-session Single/MPICK ledger, cold-start identity reset and foreground screen-awake
+# Subtest: tests/build105-durable-ledger-screen-awake.test.js
+ok 9 - tests/build105-durable-ledger-screen-awake.test.js
+  ---
+  duration_ms: 45.500641
+  type: 'test'
+  ...
+# PASS Build 108 UI redesign: three-tab navigation with Settings logs, Hybrid/Balanced dashboard, all-orders presentation, System/Light/Dark theme, separate Monitor/Settings logs, and preserved PICK controls
+# Subtest: tests/build106-ui-redesign.test.js
+ok 10 - tests/build106-ui-redesign.test.js
+  ---
+  duration_ms: 41.571087
+  type: 'test'
+  ...
+# PASS Build 107: exact correlated definitive failure releases per-ID reservations; MPICK/Batch overlap, success, UNKNOWN, timeout and uncorrelated safeguards hold
+# Subtest: tests/build107-definitive-failure-reservation.test.js
+ok 11 - tests/build107-definitive-failure-reservation.test.js
+  ---
+  duration_ms: 48.587735
+  type: 'test'
+  ...
+# PASS Build 108: Cluster distance, estimated net profit and value/km score use one consistent route-distance basis
+# Subtest: tests/build108-cluster-score-consistency.test.js
+ok 12 - tests/build108-cluster-score-consistency.test.js
+  ---
+  duration_ms: 43.398532
+  type: 'test'
+  ...
+# PASS Build 109: RESERVED/UNKNOWN/PICKED states are surfaced and non-pickable; periodic log polling and unconditional notification permission prompt are removed
+# Subtest: tests/build109-ui-reservation-performance.test.js
+ok 13 - tests/build109-ui-reservation-performance.test.js
+  ---
+  duration_ms: 45.527875
+  type: 'test'
+  ...
+# PASS historical Build111 feature acceptance against current Build152 source: metadata/CI parity, reservation ownership, Cluster score, order-state safety, event-driven logs, notification opt-in, Batch default and upload-off default
+# Subtest: tests/build111-release-acceptance.test.js
+ok 14 - tests/build111-release-acceptance.test.js
+  ---
+  duration_ms: 38.459178
+  type: 'test'
+  ...
+# PASS Build118 Spawn compatibility: pinned Frida 16.7.19, iOS 26+ resume-before-attach, iOS 14–25 Resume-before-script, deferred state restore, bundle parity and metadata
+# Subtest: tests/build117-spawn-compatibility.test.js
+ok 15 - tests/build117-spawn-compatibility.test.js
+  ---
+  duration_ms: 36.580209
+  type: 'test'
+  ...
+# PASS Build 118 order-first dashboard: live orders precede secondary controls and metrics; sorting and Cluster recommendations remain present
+# Subtest: tests/build118-order-first-dashboard.test.js
+ok 16 - tests/build118-order-first-dashboard.test.js
+  ---
+  duration_ms: 30.849471
+  type: 'test'
+  ...
+# PASS order-card metadata-first layout with Shop name and full-width pickup/dropoff addresses
+# Subtest: tests/build119-order-meta-first.test.js
+ok 17 - tests/build119-order-meta-first.test.js
+  ---
+  duration_ms: 33.135379
+  type: 'test'
+  ...
+# PASS Build 120 Monitor clear action preserves active requests, UNKNOWN state and in-flight uploads
+# Subtest: tests/build120-monitor-clear.test.js
+ok 18 - tests/build120-monitor-clear.test.js
+  ---
+  duration_ms: 30.701276
+  type: 'test'
+  ...
+# PASS Build 120 foreground notification queue, tappable detail popup and background iOS routing
+# Subtest: tests/build120-notification-routing.test.js
+ok 19 - tests/build120-notification-routing.test.js
+  ---
+  duration_ms: 35.313721
+  type: 'test'
+  ...
+# PASS Build 120 Shop metadata propagation, cache invalidation and full-width order-card layout
+# Subtest: tests/build120-shop-full-width-card.test.js
+ok 20 - tests/build120-shop-full-width-card.test.js
+  ---
+  duration_ms: 42.630513
+  type: 'test'
+  ...
+# PASS Build 123 monitor dismissal: hide/restore pending Batch and UNKNOWN while preserving live requests, reconciliation data and reservations
+# Subtest: tests/build121-monitor-dismiss.test.js
+ok 21 - tests/build121-monitor-dismiss.test.js
+  ---
+  duration_ms: 32.699191
+  type: 'test'
+  ...
+# PASS Build 126 release acceptance: app/agent/CI version parity, screen-awake default and regression suite wiring
+# Subtest: tests/build121-release-acceptance.test.js
+ok 22 - tests/build121-release-acceptance.test.js
+  ---
+  duration_ms: 37.227493
+  type: 'test'
+  ...
+# PASS Build123 monitor: clear all visible history including pending/UNKNOWN; preserve live request safety; compact activity list; Utilities button without ellipsis
+# Subtest: tests/build122-monitor-clear-all.test.js
+ok 23 - tests/build122-monitor-clear-all.test.js
+  ---
+  duration_ms: 35.292517
+  type: 'test'
+  ...
+# PASS Build123 skipped assignments: confirm and clear all skipped Assignment history without sending PICK
+# Subtest: tests/build122-skipped-assignment-clear.test.js
+ok 24 - tests/build122-skipped-assignment-clear.test.js
+  ---
+  duration_ms: 33.022833
+  type: 'test'
+  ...
+# Subtest: no unbracketed nested UIColor message sends in Sources
+ok 26 - no unbracketed nested UIColor message sends in Sources
+  ---
+  duration_ms: 12.229514
+  type: 'test'
+  ...
+# PASS Build138 UI/detail regression: overview removed; padded badges/status; full scrollable notification detail; release metadata parity
+# Subtest: tests/build125-notification-sync.test.js
+ok 26 - tests/build125-notification-sync.test.js
+  ---
+  duration_ms: 46.732041
+  type: 'test'
+  ...
+# PASS Build126 recovery notification suppression, BATCH/MPICK labels and Vietnamese diacritics
+# Subtest: tests/build126-recovery-and-labels.test.js
+ok 27 - tests/build126-recovery-and-labels.test.js
+  ---
+  duration_ms: 43.206794
+  type: 'test'
+  ...
+# PASS Build134 regression: hidden UNKNOWN reconciliation, exact Foody PID detection, consistent UI, Bundle ID/Keychain migration, and metadata parity
+# Subtest: tests/build127-regression.test.js
+ok 28 - tests/build127-regression.test.js
+  ---
+  duration_ms: 42.367497
+  type: 'test'
+  ...
+# PASS Build130: categories 0/missing/arbitrary accepted, existing thresholds preserved, live order-feed polling/UI wiring verified
+# Subtest: tests/build129-category-and-live-feed.test.js
+ok 29 - tests/build129-category-and-live-feed.test.js
+  ---
+  duration_ms: 52.544167
+  type: 'test'
+  ...
+# PASS Build134: monitor exposes per-request UNKNOWN reconciliation and verifies safe picked/not-picked resolution paths
+# Subtest: tests/build131-unknown-reconciliation-ui.test.js
+ok 30 - tests/build131-unknown-reconciliation-ui.test.js
+  ---
+  duration_ms: 34.696541
+  type: 'test'
+  ...
+# Subtest: Build138 UNKNOWN reconciliation decisions persist and replay only after target recovery handshake
+ok 32 - Build138 UNKNOWN reconciliation decisions persist and replay only after target recovery handshake
+  ---
+  duration_ms: 2.14393
+  type: 'test'
+  ...
+# PASS Build148: global single-flight PICK, shared SPLIT_ALL, general handoff evidence and zero hardcoded legacy IDs
+# Subtest: tests/build133-split-all-and-unknown-purge.test.js
+ok 32 - tests/build133-split-all-and-unknown-purge.test.js
+  ---
+  duration_ms: 34.435033
+  type: 'test'
+  ...
+# PASS Build148: session reset readiness, fail-closed initialization and lazy Objective-C callbacks
+# Subtest: tests/build135-startup-stability.test.js
+ok 33 - tests/build135-startup-stability.test.js
+  ---
+  duration_ms: 34.500257
+  type: 'test'
+  ...
+# PASS Build138 UNKNOWN recovery: readiness handshake, quiet stale replay, request-scoped ACK, and no repeated startup PICK notifications
+# Subtest: Startup replay is held until migration+restore, then ACKed by exact request ID
+ok 35 - Startup replay is held until migration+restore, then ACKed by exact request ID
+  ---
+  duration_ms: 4.078971
+  type: 'test'
+  ...
+# Subtest: A stale automatic replay is quiet and never emits the user-facing rejection event
+ok 36 - A stale automatic replay is quiet and never emits the user-facing rejection event
+  ---
+  duration_ms: 1.541701
+  type: 'test'
+  ...
+# Subtest: An unmatched stale resolution is tombstoned and ACKed without releasing another tracked order
+ok 37 - An unmatched stale resolution is tombstoned and ACKed without releasing another tracked order
+  ---
+  duration_ms: 1.355812
+  type: 'test'
+  ...
+# Subtest: A stale replay cannot delete or overwrite a newer non-UNKNOWN reservation
+ok 38 - A stale replay cannot delete or overwrite a newer non-UNKNOWN reservation
+  ---
+  duration_ms: 2.167739
+  type: 'test'
+  ...
+# Subtest: An applied startup replay is silent; only an operator reconciliation writes UNKNOWN logs
+ok 39 - An applied startup replay is silent; only an operator reconciliation writes UNKNOWN logs
+  ---
+  duration_ms: 1.859725
+  type: 'test'
+  ...
+# Subtest: Native replay is dispatched only after readiness and acknowledged decisions are removed
+ok 40 - Native replay is dispatched only after readiness and acknowledged decisions are removed
+  ---
+  duration_ms: 0.742121
+  type: 'test'
+  ...
+# Subtest: PREPARING/QUEUED and legacy UNKNOWN without handoff proof are not durable PICK requests
+ok 41 - PREPARING/QUEUED and legacy UNKNOWN without handoff proof are not durable PICK requests
+  ---
+  duration_ms: 3.643992
+  type: 'test'
+  ...
+# Subtest: Restore drops unhanded-off records and releases only their non-confirmed reservations
+ok 42 - Restore drops unhanded-off records and releases only their non-confirmed reservations
+  ---
+  duration_ms: 1.786097
+  type: 'test'
+  ...
+# Subtest: Batch cold-launch recovery marks QUEUED/PREPARING NOT_SENT and only HANDOFF/SUBMITTED UNKNOWN
+ok 43 - Batch cold-launch recovery marks QUEUED/PREPARING NOT_SENT and only HANDOFF/SUBMITTED UNKNOWN
+  ---
+  duration_ms: 0.557322
+  type: 'test'
+  ...
+# Subtest: Native request-ledger recovery requires handoff evidence and prunes the host mirror
+ok 44 - Native request-ledger recovery requires handoff evidence and prunes the host mirror
+  ---
+  duration_ms: 0.528863
+  type: 'test'
+  ...
+# Subtest: The same rule excludes UNKNOWN without handoff timestamps from native and Agent recovery
+ok 45 - The same rule excludes UNKNOWN without handoff timestamps from native and Agent recovery
+  ---
+  duration_ms: 0.249822
+  type: 'test'
+  ...
+# Subtest: Agent shutdown cleanup does not promote PREPARING to UNKNOWN or keep its transient reservation
+ok 46 - Agent shutdown cleanup does not promote PREPARING to UNKNOWN or keep its transient reservation
+  ---
+  duration_ms: 1.536623
+  type: 'test'
+  ...
+# Subtest: Finalizing a pre-handoff request as UNKNOWN is downgraded instead of restored
+ok 47 - Finalizing a pre-handoff request as UNKNOWN is downgraded instead of restored
+  ---
+  duration_ms: 0.951704
+  type: 'test'
+  ...
+# Subtest: Native UNKNOWN notification and persistence both require handoff evidence
+ok 48 - Native UNKNOWN notification and persistence both require handoff evidence
+  ---
+  duration_ms: 0.318756
+  type: 'test'
+  ...
+# Subtest: Batch UNKNOWN summaries preserve the handoff proof required by native recovery
+ok 49 - Batch UNKNOWN summaries preserve the handoff proof required by native recovery
+  ---
+  duration_ms: 0.476971
+  type: 'test'
+  ...
+# PASS Build148: removed legacy migration logic and its repeated startup logs; session reset used instead
+# Subtest: tests/build138-legacy-migration-logging.test.js
+ok 36 - tests/build138-legacy-migration-logging.test.js
+  ---
+  duration_ms: 38.204942
+  type: 'test'
+  ...
+# PASS Build148: no per-ID blacklist/audit UI, generic cold-session reset only
+# Subtest: tests/build140-legacy-id-monitor-audit.test.js
+ok 37 - tests/build140-legacy-id-monitor-audit.test.js
+  ---
+  duration_ms: 35.629612
+  type: 'test'
+  ...
+# PASS Build148: general target reset removes arbitrary session IDs and previous stores without a denylist
+# Subtest: tests/build140-target-purge-runtime.test.js
+ok 38 - tests/build140-target-purge-runtime.test.js
+  ---
+  duration_ms: 34.59833
+  type: 'test'
+  ...
+# Subtest: All UIKit-facing persistent ledger notifications are dispatched to main queue
+ok 53 - All UIKit-facing persistent ledger notifications are dispatched to main queue
+  ---
+  duration_ms: 1.23613
+  type: 'test'
+  ...
+# Subtest: Monitor updates are main-thread-safe and coalesced, not synchronous in NSNotification selector
+ok 54 - Monitor updates are main-thread-safe and coalesced, not synchronous in NSNotification selector
+  ---
+  duration_ms: 0.236497
+  type: 'test'
+  ...
+# Subtest: Second Spawn/Attach keeps healthy matching session and never force-unloads it
+ok 55 - Second Spawn/Attach keeps healthy matching session and never force-unloads it
+  ---
+  duration_ms: 0.570829
+  type: 'test'
+  ...
+# Subtest: Clean checks are silent while real cleanup remains observable
+ok 56 - Clean checks are silent while real cleanup remains observable
+  ---
+  duration_ms: 0.780953
+  type: 'test'
+  ...
+# Subtest: Legacy-ID scan/expansion controls are gone, native session reuse remains
+ok 57 - Legacy-ID scan/expansion controls are gone, native session reuse remains
+  ---
+  duration_ms: 0.89996
+  type: 'test'
+  ...
+# PASS Build152 Foundation compatibility and build/version metadata
+# Subtest: tests/build141-nsset-api-compat.test.js
+ok 40 - tests/build141-nsset-api-compat.test.js
+  ---
+  duration_ms: 32.399877
+  type: 'test'
+  ...
+# Subtest: Every new Agent clears ID caches and old default stores, and switches Auto modes OFF
+ok 59 - Every new Agent clears ID caches and old default stores, and switches Auto modes OFF
+  ---
+  duration_ms: 2.584687
+  type: 'test'
+  ...
+# Subtest: Session state reset is idempotent across repeated cold Agent loads
+ok 60 - Session state reset is idempotent across repeated cold Agent loads
+  ---
+  duration_ms: 0.848009
+  type: 'test'
+  ...
+# Subtest: Target reset fails closed if NSUserDefaults is unavailable
+ok 61 - Target reset fails closed if NSUserDefaults is unavailable
+  ---
+  duration_ms: 0.71947
+  type: 'test'
+  ...
+# Subtest: Cold launch and normal termination clear host PICK IDs, but backgrounding does not
+ok 62 - Cold launch and normal termination clear host PICK IDs, but backgrounding does not
+  ---
+  duration_ms: 0.354294
+  type: 'test'
+  ...
+# Subtest: No code-only ID denylist, no legacy scan UI, and no replay of a previous session
+ok 63 - No code-only ID denylist, no legacy scan UI, and no replay of a previous session
+  ---
+  duration_ms: 0.747444
+  type: 'test'
+  ...
+# Subtest: single/single: accept entered fake IDs but dispatch only after confirmation via the existing single PICK engine
+ok 64 - single/single: accept entered fake IDs but dispatch only after confirmation via the existing single PICK engine
+  ---
+  duration_ms: 3.862642
+  type: 'test'
+  ...
+# Subtest: server/batch: accept entered fake IDs but dispatch only after confirmation via the existing batch PICK engine
+ok 65 - server/batch: accept entered fake IDs but dispatch only after confirmation via the existing batch PICK engine
+  ---
+  duration_ms: 0.851297
+  type: 'test'
+  ...
+# Subtest: server/mpick: accept entered fake IDs but dispatch only after confirmation via the existing mpick PICK engine
+ok 66 - server/mpick: accept entered fake IDs but dispatch only after confirmation via the existing mpick PICK engine
+  ---
+  duration_ms: 1.191219
+  type: 'test'
+  ...
+# Subtest: cluster/batch: accept entered fake IDs but dispatch only after confirmation via the existing batch PICK engine
+ok 67 - cluster/batch: accept entered fake IDs but dispatch only after confirmation via the existing batch PICK engine
+  ---
+  duration_ms: 0.909938
+  type: 'test'
+  ...
+# Subtest: Server MPICK accepts explicit pre_group_code and previews exact value
+ok 68 - Server MPICK accepts explicit pre_group_code and previews exact value
+  ---
+  duration_ms: 0.917902
+  type: 'test'
+  ...
+# Subtest: Validation rejects malformed, duplicate or unsupported fake IDs before any POST
+ok 69 - Validation rejects malformed, duplicate or unsupported fake IDs before any POST
+  ---
+  duration_ms: 6.494666
+  type: 'test'
+  ...
+# Subtest: Preflight blocks automated PICK, paused Foody, missing auth context, unresolved request and reservation conflicts
+ok 70 - Preflight blocks automated PICK, paused Foody, missing auth context, unresolved request and reservation conflicts
+  ---
+  duration_ms: 9.831984
+  type: 'test'
+  ...
+# Subtest: Confirmation expires after 30 seconds, can be used once, and cannot bypass a later busy/UNKNOWN state
+ok 71 - Confirmation expires after 30 seconds, can be used once, and cannot bypass a later busy/UNKNOWN state
+  ---
+  duration_ms: 1.396853
+  type: 'test'
+  ...
+# Subtest: A refused engine releases reservations, does not fabricate any PICK result
+ok 72 - A refused engine releases reservations, does not fabricate any PICK result
+  ---
+  duration_ms: 1.832123
+  type: 'test'
+  ...
+# Subtest: Native menu has exactly three mode Test buttons and Server MPICK/Batch picker, with text input and second confirmation
+ok 73 - Native menu has exactly three mode Test buttons and Server MPICK/Batch picker, with text input and second confirmation
+  ---
+  duration_ms: 1.735141
+  type: 'test'
+  ...
+# Subtest: Mode tests use normal PICK UNKNOWN notification when the real server result is ambiguous
+ok 74 - Mode tests use normal PICK UNKNOWN notification when the real server result is ambiguous
+  ---
+  duration_ms: 0.663892
+  type: 'test'
+  ...
+# Subtest: Full Monitor clear deletes actual Batch/PICK/Upload stores, not just hiding IDs
+ok 75 - Full Monitor clear deletes actual Batch/PICK/Upload stores, not just hiding IDs
+  ---
+  duration_ms: 1.110683
+  type: 'test'
+  ...
+# Subtest: Launch/termination purge owned logs, but entering background does not erase active session
+ok 76 - Launch/termination purge owned logs, but entering background does not erase active session
+  ---
+  duration_ms: 0.43342
+  type: 'test'
+  ...
+# Subtest: Correct /pick and /mpick provenance identifies response group, not fake per-delivery response IDs
+ok 77 - Correct /pick and /mpick provenance identifies response group, not fake per-delivery response IDs
+  ---
+  duration_ms: 11.069683
+  type: 'test'
+  ...
+# PASS Build148: Build92 HTTP wire, no custom correlation header, body/native task correlation, out-of-order Batch, duplicate guard, MPICK provenance
+# Subtest: tests/build146-wire-and-correlation.test.js
+ok 44 - tests/build146-wire-and-correlation.test.js
+  ---
+  duration_ms: 55.781997
+  type: 'test'
+  ...
+# Subtest: Assignment: one ID routes to Single /pick, two or more to Server Batch regardless of currently selected mode
+ok 79 - Assignment: one ID routes to Single /pick, two or more to Server Batch regardless of currently selected mode
+  ---
+  duration_ms: 9.250479
+  type: 'test'
+  ...
+# Subtest: Build156 Assignment popup uses one Batch action and Skip
+ok 80 - Build156 Assignment popup uses one Batch action and Skip
+  ---
+  duration_ms: 0.567501
+  type: 'test'
+  ...
+# Subtest: PICK/BATCH/CLUSTER/MPICK notification builds full deduplicated request ID line and no \#0 or provenance footer
+ok 81 - PICK/BATCH/CLUSTER/MPICK notification builds full deduplicated request ID line and no \#0 or provenance footer
+  ---
+  duration_ms: 0.647028
+  type: 'test'
+  ...
+# Subtest: Agent MPICK preparation failures expose all attempted IDs to regular failed-PICK notification
+ok 82 - Agent MPICK preparation failures expose all attempted IDs to regular failed-PICK notification
+  ---
+  duration_ms: 0.723885
+  type: 'test'
+  ...
+# PASS Build148: actual Agent response callbacks preserve sent IDs + server codes for Single, Server Batch, Cluster Batch and MPICK failures
+# Subtest: tests/build147-real-response-events.test.js
+ok 46 - tests/build147-real-response-events.test.js
+  ---
+  duration_ms: 51.251258
+  type: 'test'
+  ...
+# Subtest: Build148 five-ID Batch handoff writes exactly one consolidated ledger, not 10 sync writes
+ok 84 - Build148 five-ID Batch handoff writes exactly one consolidated ledger, not 10 sync writes
+  ---
+  duration_ms: 12.235474
+  type: 'test'
+  ...
+# Subtest: Build148 uncertain native handoff stops sending remaining IDs with only one ledger checkpoint
+ok 85 - Build148 uncertain native handoff stops sending remaining IDs with only one ledger checkpoint
+  ---
+  duration_ms: 2.607577
+  type: 'test'
+  ...
+# Subtest: Build148 Retry-After and 429/503 backoff are refresh-only and reset on success
+ok 86 - Build148 Retry-After and 429/503 backoff are refresh-only and reset on success
+  ---
+  duration_ms: 2.463138
+  type: 'test'
+  ...
+# Subtest: Build148 notification popups use Mã đơn: and separate sections with a blank line
+ok 87 - Build148 notification popups use Mã đơn: and separate sections with a blank line
+  ---
+  duration_ms: 0.480872
+  type: 'test'
+  ...
+# PASS Build 152: three tabs, reachable log viewer, settings-only bundle version, release sync, and unchanged order-first layout
+# Subtest: tests/build149-ui-consistency.test.js
+ok 48 - tests/build149-ui-consistency.test.js
+  ---
+  duration_ms: 39.782845
+  type: 'test'
+  ...
+# PASS Build153 Classic: original layout and icon, smooth tabs, safe staged order refresh
+# Subtest: tests/build150-classic-from149.test.js
+ok 49 - tests/build150-classic-from149.test.js
+  ---
+  duration_ms: 36.741896
+  type: 'test'
+  ...
+# Subtest: Build 152 startup guard starts before Home and never runs on foreground transitions
+ok 90 - Build 152 startup guard starts before Home and never runs on foreground transitions
+  ---
+  duration_ms: 0.952676
+  type: 'test'
+  ...
+# Subtest: Preserve only a valid prior Attach with PID, start time, bundle, and process name
+ok 91 - Preserve only a valid prior Attach with PID, start time, bundle, and process name
+  ---
+  duration_ms: 0.52083
+  type: 'test'
+  ...
+# Subtest: Kill is verified and an unsuccessful startup cannot become a Spawn
+ok 92 - Kill is verified and an unsuccessful startup cannot become a Spawn
+  ---
+  duration_ms: 2.856588
+  type: 'test'
+  ...
+# Subtest: Build 153 release metadata matches, embedded JS identical to source
+ok 93 - Build 153 release metadata matches, embedded JS identical to source
+  ---
+  duration_ms: 4.389037
+  type: 'test'
+  ...
+# Subtest: Monitor and Settings render their hero using the original home real gradient and exact classic layout
+ok 94 - Monitor and Settings render their hero using the original home real gradient and exact classic layout
+  ---
+  duration_ms: 1.54048
+  type: 'test'
+  ...
+# Subtest: Notification templates and visible system/in-app/detail strings contain no unnecessary blank lines
+ok 95 - Notification templates and visible system/in-app/detail strings contain no unnecessary blank lines
+  ---
+  duration_ms: 0.401646
+  type: 'test'
+  ...
+# Subtest: Operational logs header reuses the exact gradient-backed Classic hero
+ok 96 - Operational logs header reuses the exact gradient-backed Classic hero
+  ---
+  duration_ms: 1.167071
+  type: 'test'
+  ...
+# Subtest: The existing compact notifications logic is preserved
+ok 97 - The existing compact notifications logic is preserved
+  ---
+  duration_ms: 0.432745
+  type: 'test'
+  ...
+# Subtest: 153 Auto server uses reverse original order, not numeric sort, with unchanged HTTP contract and one checkpoint
+ok 98 - 153 Auto server uses reverse original order, not numeric sort, with unchanged HTTP contract and one checkpoint
+  ---
+  duration_ms: 17.182306
+  type: 'test'
+  ...
+# Subtest: 153 manual server restores original delivery order before reversal even with scrambled UI selection
+ok 99 - 153 manual server restores original delivery order before reversal even with scrambled UI selection
+  ---
+  duration_ms: 3.43181
+  type: 'test'
+  ...
+# Subtest: 153 cluster, assignment and explicit ID-test Batch retain their original order
+ok 100 - 153 cluster, assignment and explicit ID-test Batch retain their original order
+  ---
+  duration_ms: 8.109179
+  type: 'test'
+  ...
+# Subtest: 153 reverse Batch still halts remaining requests when native handoff is ambiguous
+ok 101 - 153 reverse Batch still halts remaining requests when native handoff is ambiguous
+  ---
+  duration_ms: 4.570421
+  type: 'test'
+  ...
+# Subtest: 153 display reservation index exactly matches old per-ID lookup across overlapping histories and unknown states
+ok 102 - 153 display reservation index exactly matches old per-ID lookup across overlapping histories and unknown states
+  ---
+  duration_ms: 34.094742
+  type: 'test'
+  ...
+# Subtest: 153 Smart Cluster extracts units once per analysis without changing scoring output
+ok 103 - 153 Smart Cluster extracts units once per analysis without changing scoring output
+  ---
+  duration_ms: 14.970753
+  type: 'test'
+  ...
+# Subtest: 153 identical match diagnostics are coalesced, while the order feed still works with Auto off
+ok 104 - 153 identical match diagnostics are coalesced, while the order feed still works with Auto off
+  ---
+  duration_ms: 6.014495
+  type: 'test'
+  ...
+# Subtest: 153 logs retain legacy and structured payload in one message
+ok 105 - 153 logs retain legacy and structured payload in one message
+  ---
+  duration_ms: 1.486148
+  type: 'test'
+  ...
+# Subtest: 153 source-level guards: unchanged safety, wire, refresh, Spawn/Attach and upload invariants from original 152
+ok 106 - 153 source-level guards: unchanged safety, wire, refresh, Spawn/Attach and upload invariants from original 152
+  ---
+  duration_ms: 13.547716
+  type: 'test'
+  ...
+# Subtest: 154 Cluster direct Server card retains reversed server ordering with the existing mock request engine
+ok 107 - 154 Cluster direct Server card retains reversed server ordering with the existing mock request engine
+  ---
+  duration_ms: 2.905977
+  type: 'test'
+  ...
+# Subtest: 154 Cluster direct Single card emits one Batch item with the existing mock request engine
+ok 108 - 154 Cluster direct Single card emits one Batch item with the existing mock request engine
+  ---
+  duration_ms: 2.007271
+  type: 'test'
+  ...
+# Subtest: assignment single notification retains heading independently of direction filters
+ok 109 - assignment single notification retains heading independently of direction filters
+  ---
+  duration_ms: 11.565303
+  type: 'test'
+  ...
+# Subtest: assignment group follows validated server route not sorted order IDs
+ok 110 - assignment group follows validated server route not sorted order IDs
+  ---
+  duration_ms: 3.539403
+  type: 'test'
+  ...
+# Subtest: unknown heading for missing, partial, duplicate or invalid routes and coordinates
+ok 111 - unknown heading for missing, partial, duplicate or invalid routes and coordinates
+  ---
+  duration_ms: 3.14753
+  type: 'test'
+  ...
+# Subtest: assignment coordinates on validated route are preferred when provided
+ok 112 - assignment coordinates on validated route are preferred when provided
+  ---
+  duration_ms: 1.119365
+  type: 'test'
+  ...
+# Subtest: assignment direction metadata reaches existing result flow, including history restore
+ok 113 - assignment direction metadata reaches existing result flow, including history restore
+  ---
+  duration_ms: 2.387332
+  type: 'test'
+  ...
+# Subtest: native filter page exposes independent saved mask and switch; popup, background and history use direction
+ok 114 - native filter page exposes independent saved mask and switch; popup, background and history use direction
+  ---
+  duration_ms: 2.067261
+  type: 'test'
+  ...
+# Subtest: direct Single in Cluster uses one-ID Batch, preserves screen mode, filter and direction
+ok 115 - direct Single in Cluster uses one-ID Batch, preserves screen mode, filter and direction
+  ---
+  duration_ms: 10.337518
+  type: 'test'
+  ...
+# Subtest: direct Server in Cluster uses entire original server unit and existing Batch order path, not MPICK
+ok 116 - direct Server in Cluster uses entire original server unit and existing Batch order path, not MPICK
+  ---
+  duration_ms: 2.193083
+  type: 'test'
+  ...
+# Subtest: direct unit rejects stale, partial, mixed, duplicate, invalid and misclassified IDs
+ok 117 - direct unit rejects stale, partial, mixed, duplicate, invalid and misclassified IDs
+  ---
+  duration_ms: 19.189817
+  type: 'test'
+  ...
+# Subtest: direct unit rejects assigned, reserved, busy or switched-mode requests
+ok 118 - direct unit rejects assigned, reserved, busy or switched-mode requests
+  ---
+  duration_ms: 8.612702
+  type: 'test'
+  ...
+# Subtest: legacy Single/Server behavior and normal Cluster mode guard are unchanged
+ok 119 - legacy Single/Server behavior and normal Cluster mode guard are unchanged
+  ---
+  duration_ms: 7.712319
+  type: 'test'
+  ...
+# Subtest: direct bridge and card handler require explicit Cluster screen and current available row, no selection workflow
+ok 120 - direct bridge and card handler require explicit Cluster screen and current available row, no selection workflow
+  ---
+  duration_ms: 6.176102
+  type: 'test'
+  ...
+# Subtest: both matching and nonmatching displayed proposals have a Batch button
+ok 121 - both matching and nonmatching displayed proposals have a Batch button
+  ---
+  duration_ms: 1.087464
+  type: 'test'
+  ...
+# Subtest: manual tap ignores automatic filters but validates stale recommendation and protected members
+ok 122 - manual tap ignores automatic filters but validates stale recommendation and protected members
+  ---
+  duration_ms: 0.337218
+  type: 'test'
+  ...
+# Subtest: manual status changes invalidate recommendation rendering cache
+ok 123 - manual status changes invalidate recommendation rendering cache
+  ---
+  duration_ms: 0.287608
+  type: 'test'
+  ...
+# Subtest: Cluster UI retains only the existing quick recommendation action
+ok 124 - Cluster UI retains only the existing quick recommendation action
+  ---
+  duration_ms: 1.540517
+  type: 'test'
+  ...
+# Subtest: Cluster presentation groups server orders before other rows before applying existing sort
+ok 125 - Cluster presentation groups server orders before other rows before applying existing sort
+  ---
+  duration_ms: 0.361505
+  type: 'test'
+  ...
+# Subtest: Raw Cluster rows retain details and show direct type-specific Batch actions
+ok 126 - Raw Cluster rows retain details and show direct type-specific Batch actions
+  ---
+  duration_ms: 0.256866
+  type: 'test'
+  ...
+# Subtest: Existing quick action keeps stale recommendation and state guards
+ok 127 - Existing quick action keeps stale recommendation and state guards
+  ---
+  duration_ms: 0.145256
+  type: 'test'
+  ...
+# Subtest: recommendations and server cards share one full-width pickup/dropoff panel
+ok 128 - recommendations and server cards share one full-width pickup/dropoff panel
+  ---
+  duration_ms: 1.064687
+  type: 'test'
+  ...
+# Subtest: proposal summary follows first pickup and last delivery in route order and keeps metadata
+ok 129 - proposal summary follows first pickup and last delivery in route order and keeps metadata
+  ---
+  duration_ms: 0.27795
+  type: 'test'
+  ...
+# Subtest: route details and disclosure controls are removed entirely
+ok 130 - route details and disclosure controls are removed entirely
+  ---
+  duration_ms: 0.545943
+  type: 'test'
+  ...
+# Subtest: summary-only presentation preserves existing filter and manual action checks
+ok 131 - summary-only presentation preserves existing filter and manual action checks
+  ---
+  duration_ms: 0.247007
+  type: 'test'
+  ...
+# Subtest: eight directions, exact boundaries, wrap and missing or identical coordinates
+ok 132 - eight directions, exact boundaries, wrap and missing or identical coordinates
+  ---
+  duration_ms: 7.653165
+  type: 'test'
+  ...
+# Subtest: bounded endpoint cache and coordinate change
+ok 133 - bounded endpoint cache and coordinate change
+  ---
+  duration_ms: 4.423767
+  type: 'test'
+  ...
+# Subtest: server heading follows first pickup/final delivery in routes, not delivery ID or send order
+ok 134 - server heading follows first pickup/final delivery in routes, not delivery ID or send order
+  ---
+  duration_ms: 2.973018
+  type: 'test'
+  ...
+# Subtest: invalid server route uses delivery array fallback and missing coordinates stay unknown
+ok 135 - invalid server route uses delivery array fallback and missing coordinates stay unknown
+  ---
+  duration_ms: 2.063175
+  type: 'test'
+  ...
+# Subtest: independent filter masks, disabled/all/empty, manual list retains nonmatching order
+ok 136 - independent filter masks, disabled/all/empty, manual list retains nonmatching order
+  ---
+  duration_ms: 2.810736
+  type: 'test'
+  ...
+# Subtest: Cluster applies mask to optimized route endpoints, exposes COD and all stop addresses, rejects without hiding
+ok 137 - Cluster applies mask to optimized route endpoints, exposes COD and all stop addresses, rejects without hiding
+  ---
+  duration_ms: 17.244409
+  type: 'test'
+  ...
+# Subtest: Cluster rejected unit has actual geometry reason, not invented missing address
+ok 138 - Cluster rejected unit has actual geometry reason, not invented missing address
+  ---
+  duration_ms: 2.598338
+  type: 'test'
+  ...
+# Subtest: match snapshot and manual success metadata use transport direction
+ok 139 - match snapshot and manual success metadata use transport direction
+  ---
+  duration_ms: 5.921715
+  type: 'test'
+  ...
+# Subtest: UIKit source contract: proposals first, quick action reuses validated existing manual path, notification directions and independent profiles
+ok 140 - UIKit source contract: proposals first, quick action reuses validated existing manual path, notification directions and independent profiles
+  ---
+  duration_ms: 2.409998
+  type: 'test'
+  ...
+# Subtest: prefer COD zero, even if competing paid-COD units have higher fee; choose maximum feasible number of zero orders
+ok 141 - prefer COD zero, even if competing paid-COD units have higher fee; choose maximum feasible number of zero orders
+  ---
+  duration_ms: 35.918261
+  type: 'test'
+  ...
+# Subtest: all mode prefers maximum feasible order count independent of COD
+ok 142 - all mode prefers maximum feasible order count independent of COD
+  ---
+  duration_ms: 25.34546
+  type: 'test'
+  ...
+# Subtest: zero-only mode rejects unknown and positive COD, preserves rejected display candidates
+ok 143 - zero-only mode rejects unknown and positive COD, preserves rejected display candidates
+  ---
+  duration_ms: 3.916899
+  type: 'test'
+  ...
+# Subtest: composition groups identical types in Vietnamese; keeps atomic group and pickup precedence
+ok 144 - composition groups identical types in Vietnamese; keeps atomic group and pickup precedence
+  ---
+  duration_ms: 5.191664
+  type: 'test'
+  ...
+# Subtest: turn check spans unit transitions and ignores zero-distance stops
+ok 145 - turn check spans unit transitions and ignores zero-distance stops
+  ---
+  duration_ms: 1.268227
+  type: 'test'
+  ...
+# Subtest: absolute extra-distance limit works separately from ratio
+ok 146 - absolute extra-distance limit works separately from ratio
+  ---
+  duration_ms: 1.619969
+  type: 'test'
+  ...
+# Subtest: ETA is informational; updating ETA or COD presence invalidates cache
+ok 147 - ETA is informational; updating ETA or COD presence invalidates cache
+  ---
+  duration_ms: 3.195788
+  type: 'test'
+  ...
+# Subtest: COD setting scoped to Cluster and native card shows composition and estimated duration; source bundle matches
+ok 148 - COD setting scoped to Cluster and native card shows composition and estimated duration; source bundle matches
+  ---
+  duration_ms: 3.220628
+  type: 'test'
+  ...
+# Build156 synthetic Node list 1000 rows cold ms: 19.77
+# Subtest: 156 Single flattened rows are unique, per-member fields are exact, missing fees stay unknown
+ok 149 - 156 Single flattened rows are unique, per-member fields are exact, missing fees stay unknown
+  ---
+  duration_ms: 7.973642
+  type: 'test'
+  ...
+# Subtest: 156 exact distance threshold and independent direction profile; no dispatch during filter change
+ok 150 - 156 exact distance threshold and independent direction profile; no dispatch during filter change
+  ---
+  duration_ms: 1.880737
+  type: 'test'
+  ...
+# Subtest: 156 Single manual one or several independent IDs use existing Batch, no new wire mechanism
+ok 151 - 156 Single manual one or several independent IDs use existing Batch, no new wire mechanism
+  ---
+  duration_ms: 11.560995
+  type: 'test'
+  ...
+# Subtest: 156 reject partial Server group, mixed group/native, duplicate, unavailable, stale, reserved
+ok 152 - 156 reject partial Server group, mixed group/native, duplicate, unavailable, stale, reserved
+  ---
+  duration_ms: 9.782738
+  type: 'test'
+  ...
+# Subtest: 156 Assignment one/full Batch, partial selection rejected before any handoff, exact member COD
+ok 153 - 156 Assignment one/full Batch, partial selection rejected before any handoff, exact member COD
+  ---
+  duration_ms: 6.340552
+  type: 'test'
+  ...
+# Subtest: 156 Batch actual response handling reports successful subtotal, failure and unknown without whole success
+ok 154 - 156 Batch actual response handling reports successful subtotal, failure and unknown without whole success
+  ---
+  duration_ms: 5.185689
+  type: 'test'
+  ...
+# Subtest: 156 UI source contracts: two primary Assignment actions, Single selection/footer and existing card reuse
+ok 155 - 156 UI source contracts: two primary Assignment actions, Single selection/footer and existing card reuse
+  ---
+  duration_ms: 1.577617
+  type: 'test'
+  ...
+# Subtest: 156 synthetic list 1000 independent deliveries: unique rows, unchanged snapshot suppressed
+ok 156 - 156 synthetic list 1000 independent deliveries: unique rows, unchanged snapshot suppressed
+  ---
+  duration_ms: 41.936744
+  type: 'test'
+  ...
+# Subtest: 156 fee update: distinct shipping fee fields, exact zero, unknown, original earnings unchanged
+ok 157 - 156 fee update: distinct shipping fee fields, exact zero, unknown, original earnings unchanged
+  ---
+  duration_ms: 2.476504
+  type: 'test'
+  ...
+# Subtest: 156 fee update: Assignment visual distance order is independent of original IDs
+ok 158 - 156 fee update: Assignment visual distance order is independent of original IDs
+  ---
+  duration_ms: 3.674103
+  type: 'test'
+  ...
+# PASS Build 134 configuration: Server Batch default, refresh cadence preserved, global sequential PICK gate, bundled JS only and exact Batch correlation
+# Subtest: tests/build94-configuration.test.js
+ok 62 - tests/build94-configuration.test.js
+  ---
+  duration_ms: 43.516246
+  type: 'test'
+  ...
+# PASS Build 95: persistent reservations, min-order constraint, net-profit score basis, and JSON upload retained
+# Subtest: tests/build95-smartcluster-persistence.test.js
+ok 63 - tests/build95-smartcluster-persistence.test.js
+  ---
+  duration_ms: 40.22547
+  type: 'test'
+  ...
+# PASS Build 96: manual UNKNOWN reconciliation, Batch per-request resolution, MPICK member reservation, persisted unlock/keep semantics, and native UI wiring
+# Subtest: tests/build96-unknown-reconciliation.test.js
+ok 64 - tests/build96-unknown-reconciliation.test.js
+  ---
+  duration_ms: 47.574437
+  type: 'test'
+  ...
+# PASS Build 108 inherited monitor: Batch checkpoint before responses, no false UNKNOWN, restart monitor wiring, unique/correlated upload lifecycle and upload data privacy
+# Subtest: tests/build97-operation-monitor.test.js
+ok 65 - tests/build97-operation-monitor.test.js
+  ---
+  duration_ms: 55.336914
+  type: 'test'
+  ...
+# PASS sequential-pick-engine: global single-flight across Single/Server/Cluster/MPICK, same-Batch immediate fan-out, UNKNOWN lock, late-response recovery and shared SPLIT_ALL aggregate
+# Subtest: tests/concurrent-pick-engine.test.js
+ok 66 - tests/concurrent-pick-engine.test.js
+  ---
+  duration_ms: 58.649845
+  type: 'test'
+  ...
+# PASS config-audit: activeMode, separate auto toggles, independent mode filters, immediate live sync, cluster defaults and UI sync
+# Subtest: tests/config-audit.test.js
+ok 67 - tests/config-audit.test.js
+  ---
+  duration_ms: 38.841862
+  type: 'test'
+  ...
+#   ok - Single, Server and Cluster read only their own filter profile
+#   ok - Server filter edits do not mutate Single or Cluster profiles
+#   ok - Cluster checks aggregate price against the Cluster profile, not another mode
+#   ok - live filter update republishes current snapshot immediately without dispatching PICK
+#   ok - confirmed automated PICK success stops shared AutoPick immediately
+#   ok - live API test success does not stop AutoPick
+#   ok - native preferences persist independent profiles and migrate the previous shared filter to all modes
+#   ok - filter editors select separate Single, Server and Cluster profiles
+#   ok - APFPrefs save notification immediately pushes the full profile dictionary while attached
+# PASS: 9 independent-filter/live-sync tests
+# Subtest: tests/independent-filters-stop.test.js
+ok 68 - tests/independent-filters-stop.test.js
+  ---
+  duration_ms: 62.222237
+  type: 'test'
+  ...
+# log-viewer-ui.test.js: PASS
+# Subtest: tests/log-viewer-ui.test.js
+ok 69 - tests/log-viewer-ui.test.js
+  ---
+  duration_ms: 32.256606
+  type: 'test'
+  ...
+# logging-api-signature.test.js: PASS
+# Subtest: tests/logging-api-signature.test.js
+ok 70 - tests/logging-api-signature.test.js
+  ---
+  duration_ms: 38.474834
+  type: 'test'
+  ...
+# logging-integration.test.js: PASS
+# Subtest: tests/logging-integration.test.js
+ok 71 - tests/logging-integration.test.js
+  ---
+  duration_ms: 40.449902
+  type: 'test'
+  ...
+# logging-schema.test.js: PASS
+# Subtest: tests/logging-schema.test.js
+ok 72 - tests/logging-schema.test.js
+  ---
+  duration_ms: 32.004643
+  type: 'test'
+  ...
+# PASS manual-filter-and-menu: no simulation UI, inline Cluster recommendations, manual filter override, mode-specific filter profiles, filter Back navigation
+# Subtest: tests/manual-filter-and-menu.test.js
+ok 73 - tests/manual-filter-and-menu.test.js
+  ---
+  duration_ms: 37.817364
+  type: 'test'
+  ...
+# PASS mode-aware-notifications: mode labels, legacy icons, mechanisms, batch outcomes and UNKNOWN notifications
+# Subtest: tests/mode-aware-notifications.test.js
+ok 74 - tests/mode-aware-notifications.test.js
+  ---
+  duration_ms: 39.995344
+  type: 'test'
+  ...
+# PASS objc-source-sanity: 25 Objective-C headers/implementations scanned
+# Subtest: tests/objc-source-sanity.test.js
+ok 75 - tests/objc-source-sanity.test.js
+  ---
+  duration_ms: 51.529318
+  type: 'test'
+  ...
+# PASS rebase-integrity: iOS 14–25 Resume-before-script Foody connection lifecycle, v6.6.12 agent parity and metadata
+# Subtest: tests/rebase-integrity.test.js
+ok 76 - tests/rebase-integrity.test.js
+  ---
+  duration_ms: 42.550311
+  type: 'test'
+  ...
+#   ok - HTTP 200 processes the order list and completes the request
+#   ok - three consecutive 503 responses activate refresh-only backoff
+#   ok - 429 throttles refresh then an HTTP 200 valid list clears the backoff
+#   ok - 503 delivered in several callbacks of the same task counts once
+#   ok - timeout releases in-flight only after the watchdog; late responses are dropped
+#   ok - rapid STOP/START keeps exactly one loop and ignores old generation callbacks
+#   ok - callback queued before STOP is discarded
+#   ok - incomplete assignment buffers expire and are bounded
+#   ok - oversized order-list response is dropped and fails the request
+#   ok - ID caches respect limits and TTL without evicting fresh entries
+#   ok - 60 minute soak keeps every store bounded and only one sweeper timer exists
+#   ok - dispose clears timers and data
+#   ok - order list JSON is parsed exactly once per response
+#   ok - v6.6.11 activeMode selection is deterministic on randomized inputs
+#   ok - refresh continues while a pick response is pending without overlapping refresh tasks
+#   ok - chunk buffers avoid repeated string concatenation and enforce a global hard cap
+#   ok - ambiguous Batch handoff stops later IDs and releases only requests definitely not sent
+#   (differential pick calls compared: 417)
+# PASS: 17 refresh-lifecycle / memory / differential tests
+# Subtest: tests/refresh-lifecycle.test.js
+ok 77 - tests/refresh-lifecycle.test.js
+  ---
+  duration_ms: 3135.581801
+  type: 'test'
+  ...
+#   ok - replay JSON selects the four same-direction orders and excludes the six mixed bearings
+#   ok - real JSON excludes status=200 and drops standalone duplicates already inside a server group
+#   ok - reserved IDs are unavailable cluster members and invalidate cached proposals
+#   ok - server group remains one atomic unit and retains its route event order
+#   ok - missing, inverted and zero coordinates exclude a unit with a diagnostic reason
+#   ok - circular bearings use the shorter angular difference
+#   ok - opposite directions do not form a recommendation even when pickups are adjacent
+#   ok - a route with a reverse turn over the configured angle is rejected despite similar bearings
+#   ok - minimum price is applied to the grouped total, not to each member
+#   ok - minimum COD and maximum route distance are evaluated on the aggregate cluster
+#   ok - detour ratio divides by the longest standalone route and reports extra km
+#   ok - pickup-to-dropoff precedence is maintained for every delivery order
+#   ok - single + server-group and server-group + server-group are supported as intact units
+#   ok - MAX_ORDERS is counted in delivery-order IDs, not the number of units
+#   ok - cluster cache invalidates when a changed excluded row remains invalid
+#   ok - candidate output is capped at five non-overlapping recommendations
+#   ok - Single sends one /pick; Server MPICK preserves group; Server Batch and Cluster use real-ID batch
+#   ok - turning off a mode auto switch still scans/emits candidates and never sends PICK
+#   ok - mode transition guard blocks the first refresh cycle without changing mode auto setting
+#   ok - Cluster has no silent fallback to Single when there is no route-compatible pair
+#   ok - manual Single and Server PICK override shared filter thresholds but retain hard safety
+#   ok - Cluster display offers geometry-valid recommendations outside aggregate filters for manual PICK only
+#   ok - category filter is ignored while automatic Cluster still enforces district filters
+#   ok - explicitly selected Server MPICK does not expand a server group into independent singles
+# PASS: 24 v6.6.12 Smart Cluster / dispatch tests
+# Subtest: tests/smart-order-clustering.test.js
+ok 78 - tests/smart-order-clustering.test.js
+  ---
+  duration_ms: 227.30438
+  type: 'test'
+  ...
+#   ok - START preserves pending/UNKNOWN pick state and picked IDs
+#   ok - START preserves busy state while an explicit API test is awaiting response
+#   ok - PICK timeout retains the global sequential lock until a late response resolves UNKNOWN
+#   ok - SINGLE PICK preparation failure releases only the definitely-unsent reservation
+#   ok - Assignment single-pick preparation failure emits a forced failure reason
+#   ok - batch with only pre-handoff failures releases all per-order and group reservations
+#   ok - SINGLE PICK ambiguous handoff preserves metadata and per-ID reservation
+#   ok - MPICK preparation failure releases its group reservation
+#   ok - MPICK ambiguous handoff preserves its metadata and blocks duplicate MPICK
+#   ok - 429 and repeated 503 calculate adaptive refresh backoff
+#   ok - verbose filter logs show km and price for non-matching orders and are throttled
+#   ok - response chunk append reuses the original chunk array
+#   ok - chunk count ceiling rejects streams with excessive tiny callbacks
+# PASS: 13 v6.6.7 safety/verbose regression tests
+# Subtest: tests/v667-safety-verbose.test.js
+ok 79 - tests/v667-safety-verbose.test.js
+  ---
+  duration_ms: 66.448879
+  type: 'test'
+  ...
+# workflow-build-log.test.js: PASS
+# Subtest: tests/workflow-build-log.test.js
+ok 80 - tests/workflow-build-log.test.js
+  ---
+  duration_ms: 31.277983
+  type: 'test'
+  ...
+1..177
+# tests 177
+# suites 0
+# pass 177
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7569.702975

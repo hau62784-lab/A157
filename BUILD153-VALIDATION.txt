@@ -1,0 +1,31 @@
+AutoPick Pro v6.6.12 — Build 153 Performance & Stability
+Input: user-supplied AutoPick-Pro-v6.6.12-build152-source(2).zip
+
+BASELINE BEFORE EDITING
+Node regression suite: 116/116 passed.
+
+IMPLEMENTED
+- Reverse original delivery_orders for normal Server Batch Auto/manual; manual UI selection order is not used for dispatch order. Assignment, explicit manual-ID test, Smart Cluster and MPICK unchanged.
+- Preserve no-added-delay request dispatch, refresh intervals, existing backoff, global single-flight and UNKNOWN handling.
+- Schedule decision before display snapshot; post manual PICK before card render.
+- Smart Cluster reuses extracted units; display reservation history indexed once per snapshot; suppress unchanged reservation writes and repeated identical match logs.
+- Retain existing UIStackView and visual design; reuse exact cards, replace only changed cards in place when possible, and preserve generation/index mapping during staged swaps.
+- Suspend hidden screen presentation; thermal-sensitive UI-only refresh coalescing (65/120/220ms). Do not change network refresh interval due to thermal state.
+- Parse structured logs on serial background queue; combine legacy/structured IPC; coalesce log and monitor UI; filter table data once per presentation; trim persisted log every 50 appended events and before load/export. Retention can temporarily exceed 1000 by up to 49 events under ordinary successful writes; viewer/export retains the 1000-event limit.
+- Existing preference save notification replaces redundant 500ms poll. No change to APFPrefs/FridaController source.
+- One diagnostic event per Batch for queue wait and handoff/checkpoint, with thermal state sampled at native log receipt.
+
+VALIDATION AFTER EDITING
+- Node tests: 125/125 passed (116 existing + 9 new).
+- Source and embedded Frida agent byte-identical; both pass node --check.
+- Native portable C gunzip logic test passed.
+- PHP syntax passed; app plist parsed and version 6.6.12 build 153 verified.
+- 18 important unchanged JS function slices and 6 important unchanged files checked against original Build152 SHA256 fixture.
+- Regression assertions updated for new release metadata, intentional implementation changes, and the superseded full-agent byte-for-byte Build149 requirement. The replacement invariant checks preserve unchanged critical sections and tests cover changed behavior. No failing tests suppressed.
+- GitHub workflow updated to Build153 and retains full regression suite.
+
+LIMITATIONS
+No Xcode/iOS SDK in this environment. No IPA, Objective-C compilation, device UI/runtime test, CPU/RAM/FPS benchmark, live server or Code 1 reproduction. Node mocks do not prove actual server arrival order. The original full-list UIStackView is still present (not fully virtualized UITableView). No full asynchronous durable-state rewrite, full incremental Frida transport, upload deduplication, or CPU/RAM sampler implemented. Durable ledger writes preserved. No GitHub push performed. Server PHP unchanged; do not replace separately deployed server scripts with this archive.
+
+RECOMMENDED DEVICE ACCEPTANCE
+Build via GitHub Actions; test cold launch/Spawn/Attach, Single/MPICK/Batch/Cluster manual and auto, all orders scrolling and changing sort, change filter live, Stop, UNKNOWN reconciliation, log/monitor/notification, light/dark appearance. Compare same device, same refresh interval and equivalent workloads for 5/15/30/60 minutes; inspect thermal state and Batch diagnostic events for Code 1. Do not treat successful mock tests as evidence of real-world stability or guaranteed latency.

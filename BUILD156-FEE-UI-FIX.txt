@@ -1,0 +1,8 @@
+Build 156 – Fee UI Fix (v6.6.12)
+Base: AutoPick-Pro-v6.6.12-build156-fee-update-source(1).zip
+- Assignment rows: same 8-sector border palette as Single/Server/Cluster. Unknown direction uses neutral secondary label color. Distance sorting unchanged.
+- Single: shippingFee as main price, removed extra Shipping fee riêng / Tiền công line; footer uses Tổng phí. Visual Giá cao sort uses shippingFee; auto filters unchanged (earnings semantics).
+- Cluster: declared kmKnown/codKnown, guard nullable price/distance/COD; unknown COD not labeled zero.
+- No change to request engine, group integrity checks, agent, bridge or actual PICK eligibility. Partial Assignment and separate Server member PICK remain unavailable.
+- Node test suite: 180/180 pass; 177 existing tests (one display expectation updated) + 3 UI source-contract tests. JavaScript syntax, agent/bundle equality and PHP lint pass.
+- Xcode/iOS build and real backend not tested; cannot certify absence of other build/runtime errors. Preview uses provided JSON list as illustrative Assignment, not a real assignment event.

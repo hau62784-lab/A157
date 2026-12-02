@@ -1,0 +1,6 @@
+Build 156 / Compact Card Check (UI only)
+- Shared cached 28pt rounded blue icon, 44pt individual touch target; unchecked, checked and mixed states.
+- Select-all in Assignment and Single uses the same icon (no old square glyph).
+- Tap card body or individual check to toggle selection. Embedded controls excluded; scrolling uses native gesture recognition. Single card index resolved from the committed stack, preserving card reuse and existing eligibility checks.
+- No changes to PICK handlers, engine, agent, filters, prices or sorting.
+- Focused tests in BUILD156-COMPACT-CARD-CHECK-TEST.log; static and local fixture checks only. No Xcode/iPhone runtime verification.

@@ -1,0 +1,85 @@
+AUTOPICK PRO v6.6.12 BUILD 154 — VALIDATION
+Base: exact user-supplied Build 153 source ZIP.
+Before editing: Node regression suite 125/125 PASS.
+After editing: Node suite 134/134 PASS (125 previous checks plus 9 new tests).
+New coverage: 8 headings, exact boundaries and wrap; missing and equal endpoints;
+512-entry cache; explicit server route ordering and fallback; independent masks;
+cluster route endpoints, total COD, all addresses, rejection metadata; match/manual
+request metadata; UIKit source wiring and notification format.
+Existing version and intended layout assertions updated for Build 154. The original
+function hash guards still verify all untouched functions; only explicit direction
+metadata/condition additions are normalized before comparing the old hashes.
+APFPrefs.m and APFMenu.m are intentionally changed and checked by behavioral and
+source regressions instead of comparing their complete old-file hashes.
+JS syntax (both copies), exact bundle equality, PHP syntax, native zlib regression,
+Info.plist version and workflow version checked successfully.
+Limitations: Linux environment lacks Xcode and iOS SDK; Objective-C checks are static.
+No IPA compilation, signing, device test, live Foody request or server response test.
+No GitHub push performed. Use the included Actions workflow to compile and test on device.
+
+Build 154 revision — Assignment direction and primary filter UI
+Regression suite: 140/140 PASS (134 existing checks + 6 new checks).
+Assignment headings are calculated only from validated endpoints: single pickup/dropoff,
+multiple deliveries with complete, valid route ordering. Missing or invalid data is unknown.
+Assignment notification and history carry the same direction metadata; no change to request
+routing, ordering, assignment filter independence, or hook installation. The source hash
+assertion normalizes only the new direction field in the message-handler portion of its slice.
+The main settings filter page now offers eight direction buttons, enable switch, select/clear all,
+using the existing independent profile persistence and synchronization path.
+JS syntax and exact agent/bundle equality checked. Native UI source checked statically;
+no Xcode build, live Assignment payload, iPhone UI or GitHub build verified in this environment.
+
+--- Build 154 Cluster UI revision ---
+Base: AutoPick-Pro-v6.6.12-build154-direction-fix-source.zip
+Scope: presentation only. Remove selection controls; preserve pre-existing quick recommendation action for matching proposals; display server_group before other rows in Cluster; existing price/distance sorting within each group. Raw single/server rows display full details and mode hint; no new cross-mode dispatch implemented. Preserve assignment directions, filters and existing dispatch handlers.
+Tests: node --test --test-concurrency=1 tests/*.test.js: 144 passed, 0 failed. Four new static UI contracts. Five historical test files updated to reflect removed selection controls; unrelated safety checks retained. Existing JS agent, native bridge, workflow and action handler implementations verified unchanged against the input archive. JavaScript syntax and agent/bundle parity verified.
+Limitations: no Xcode/iOS SDK in this environment; no physical iPhone testing, no live Foody calls, no IPA compilation, no GitHub push. No claim of runtime performance improvement.
+
+--- Build 154 Cluster direct card revision ---
+Base: AutoPick-Pro-v6.6.12-build154-cluster-ui-source.zip.
+Single and full Server-group cards in Cluster use explicit user-triggered Batch actions;
+Single is a one-ID Batch, Server reuses the existing reverse-original-order Batch path.
+The current screen mode, auto settings and separate Server MPICK preference remain unchanged.
+The bridge adds a specific Cluster unit intent, verified against active mode and latest snapshot.
+Reject invalid, duplicate, stale, partial or mixed units, assigned/reserved IDs and busy operations;
+retain existing global operation, response correlation, recovery and reservation checks.
+No new endpoint, hook, refresh-loop change, automatic dispatch or request engine change.
+Tests: 152/152 passed, including 8 new simulated/static checks. Two existing UI/bridge assertions
+updated for the explicit action, with original bridge integrity hash retained after normalization of
+only the inserted method. Both JS files are syntax-checked and byte-identical.
+Limitations: Linux static UIKit checks, mock request engine only. No Xcode/IPA, iPhone hardware,
+Foody live calls, server acceptance, or GitHub push verified.
+
+--- Build 154 Compact Route UI revision ---
+Base: AutoPick-Pro-v6.6.12-build154-cluster-direct-source.zip.
+Presentation only: reuse the existing full-width pickup/dropoff panel for both Cluster
+recommendations and raw order cards. Proposal endpoints are first P and final D in
+route order, with safe missing-address placeholders. Multi-stop route rows are hidden
+by default and created lazily on explicit "Xem chi tiết tuyến"; collapse is supported.
+Rebuilt cards default to collapsed; reused cards retain their current disclosure state.
+Recommendation metadata, filter reasons, existing buttons and mode ordering retained.
+156/156 Node tests passed (152 regression checks plus 4 new static UI contracts).
+Two existing static tests updated to inspect the extracted shared address panel.
+All pre-existing files except TestViewController.m, those two tests and this report
+are byte-identical to the base ZIP. Manual action handlers unchanged. JS syntax and
+agent/bundle exact equality passed. No Xcode/iOS SDK or real-device test available;
+no IPA compilation, runtime UI verification, live requests or GitHub push performed.
+
+--- Build 154 Summary-only UI revision ---
+Base: AutoPick-Pro-v6.6.12-build154-compact-route-source.zip.
+Removed the optional route detail button, detail stack and its event handler from both
+recommendation and raw order cards. The shared first-pickup/last-delivery summary,
+metadata, filter reasons and existing action handlers remain intact. Route data and
+calculation logic are unchanged. Updated the static UI contract for removal.
+Node test suite: 156/156 passed. No Xcode/IPA, real-device UI or live-server verification.
+
+--- Build 154 Cluster manual Batch button revision ---
+Base: AutoPick-Pro-v6.6.12-build154-summary-only-source.zip.
+All displayed route-feasible recommendations show the explicit manual Batch button,
+including those outside automatic filter thresholds. Filter reasons stay visible.
+Manual action keeps active-mode, current recommendation, per-member status, and
+existing agent validation. Disable button for empty IDs or SENDING/SUCCESS/UNKNOWN
+members; refresh recommendation cache after manual status changes. Agent, bridge,
+automatic filtering and dispatch unchanged. Updated two static UI expectations and
+added three static contracts. 159/159 Node tests passed (including existing simulated
+manual filter override tests). No Xcode build, physical iPhone or live Foody validation.

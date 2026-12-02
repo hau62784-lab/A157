@@ -1,0 +1,22 @@
+AutoPick Pro 6.6.12 Build 155 — Smart Cluster V2
+Base: AutoPick-Pro-v6.6.12-build154-cluster-manual-batch-source.zip
+
+Implemented: confirmed COD-zero priority, Cluster-specific COD preference setting,
+compact composition labels, full-route turn checks, 2 km extra-distance ceiling,
+45 degree new-install default (saved existing angle preserved), informational
+route duration estimate (25 km/h plus 5 minutes per delivery order), bounded
+connector cache and expansion-plan evaluation budget.
+
+Validation: node --test --test-concurrency=1 tests/*.test.js: 167 pass, 0 fail
+(159 regression + 8 new). Node syntax check both agent files, byte-for-byte
+bundle equality, PHP lint, native portable gunzip C test, and plist versions pass.
+Build-version expectations updated to 155; default-angle expectations to 45.
+
+Synthetic dense northbound dataset, local Node VM, cold analysis milliseconds
+(single comparison run; not an iPhone or production benchmark):
+rows 10: Build154 76, Build155 72
+rows 30: Build154 468, Build155 85
+rows 50: Build154 425, Build155 79
+rows 100: Build154 449, Build155 82
+Search bounded by configured candidate and beam settings; no global optimum guarantee.
+No live Foody request, Xcode/IPA compilation, physical-device test, or GitHub push.

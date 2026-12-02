@@ -1,0 +1,14 @@
+Build 156 – Partial Assignment & individual Server member Batch
+Base: AutoPick-Pro-v6.6.12-build156-fee-ui-fix-source(1).zip
+Version: v6.6.12; build: 156 (unchanged).
+
+Changes:
+- Assignment: nonempty subset of complete known IDs may be chosen; sends only selected IDs using existing correlated Batch. Original ID order preserved. Empty, duplicate, foreign, incomplete or reserved selected IDs rejected. No MPICK fallback.
+- Single: eligible members of server groups may be selected individually or with other eligible IDs via existing manual Batch path. Keeps duplicate, availability, snapshot, reservation/UNKNOWN and global operation lock checks. No changes to automatic logic.
+- Existing UI colors, shipping fee display, and distance sort preserved. Partial assignment totals only use known selected earnings/COD; no parent total apportionment. Popup closes upon decision; unselected IDs are not submitted.
+- Old notes/logs retained as historical baseline; this note supersedes prior partial-pick limitations in UI/agent, not actual server permissions.
+
+Validation:
+- 184/184 Node tests passed; four old test expectations changed to match the requested manual behavior; regression cases added for exact selected IDs, invalid IDs, incomplete assignment, reservations and rejected server response.
+- JS syntax check, bundle byte equality and PHP syntax check passed.
+- Xcode and iOS device build/runtime not tested (Linux environment). Live backend authorization and partial acceptance not tested; use only with explicit platform permission. No actual PICK requests sent during tests.

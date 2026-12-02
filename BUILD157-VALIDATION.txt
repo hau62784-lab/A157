@@ -1,0 +1,6 @@
+Node regression: 215 tests, 214 passed, 0 failed, 1 skipped.
+Node syntax checks: passed for both agent files.
+Agent source and bundle byte equality: passed.
+Info.plist CFBundleVersion: 157.
+No Xcode compilation, iOS installation or live application runtime testing performed.
+Offline UI demo only; no runtime modification of third-party responses.

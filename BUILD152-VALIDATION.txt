@@ -1,0 +1,30 @@
+AutoPick Pro v6.6.12 — Build 152 source patch
+
+Input: user-uploaded archive_261124_020439.zip containing Build 151 source and screenshots IMG_0822, IMG_0824, IMG_0825.
+
+Screenshot diagnosis:
+- IMG_0825 order management header has true diagonal navy -> deep-teal gradient.
+- IMG_0822 monitor header and IMG_0824 settings header had flat gray backgrounds despite the logo/layout being similar.
+
+Changes:
+1. New APFClassicHeroView UIView subclass uses CAGradientLayer as its backing layer, so gradients fill correct bounds at all sizes.
+2. Original home gradient source values copied directly from TestViewController.m; logo and typography/padding/radius copied from that same source.
+3. Monitor and Settings use the same shared real-gradient header card. Auto-appearance adapts to dark/light style and app-window override.
+4. APFMenu.m removes repeated blank lines from notification templates and normalizes system notifications, in-app banner and expanded detail including server messages.
+5. Build metadata updated to 152. Frida agent changed ONLY in AUTOPICK_AGENT_BUILD, while Spawn/Attach, PICK, Batch, Cluster and upload logic remain unchanged.
+
+Validation:
+- 114/114 Node.js source/regression tests passed locally.
+- php -l server/receive-orders.php passed.
+- Source Frida agent bundle and root file are byte-identical.
+- Original source FridaController.m, AppDelegate.m, TestViewController.m, APFPrefs.m are byte-identical to uploaded Build151.
+- ZIP CRC and source layout validated.
+
+Not tested: physical iPhone UI, iOS Xcode compilation, signed IPA, live Foody/SPX interactions. Rebuild IPA using iOS build workflow.
+
+The user-provided archive contained Build151 app source only. This ZIP preserves the accompanying server/receive-orders.php from that source and does NOT merge previous two-account host PHP changes. Do not replace your separately deployed host scripts using this app-source package.
+
+Follow-up correction, operational logs header:
+- APFLogViewerController.m now uses APFClassicHeroView (same real diagonal gradient, original logo, typography and padding as all other headers).
+- Log search, filters, live updates, log export and clear actions are unchanged.
+- The previously completed compact-notification fix remains present.

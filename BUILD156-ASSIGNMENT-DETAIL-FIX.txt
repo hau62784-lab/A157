@@ -1,0 +1,8 @@
+AutoPick Pro v6.6.12 Build 156 — Assignment Detail Fix
+Base: AutoPick-Pro-v6.6.12-build156-source(2).zip
+Changes:
+- Normalize Assignment display reference index for nested orders[].order and legacy flat orders[]. Match by ref_order_id; duplicate/missing references stay unknown.
+- Popup: short heading and separate ID, group earnings, COD, route km and heading; each row has prominent shipping fee, individual COD/km, colored heading and separate pickup/dropoff fields. Keep near-to-far sort, existing direction palette, selection and two action buttons.
+- No changes to PICK dispatch, validation, request templates, filters, native callback or order-ID ordering.
+Validation: 184 existing tests + 3 new reproducible tests + 1 local user JSON fixture test = 188 passed, 0 failed. User JSON not included in the archive. Local sample: five rows; group earnings 156254; member fees total 234238; COD 248916; distance 29979 m; direction Southeast 120 degrees.
+Agent syntax and byte-identical bundle verified. No Xcode/UIKit build, device test or server requests performed.

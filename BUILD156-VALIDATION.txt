@@ -1,0 +1,73 @@
+AUTOPICK PRO v6.6.12 – BUILD 156
+Smart Assignment & Multi-Select Single
+Báo cáo kiểm thử / release candidate
+
+SOURCE NỀN: AutoPick-Pro-v6.6.12-build155-source.zip do người dùng cung cấp.
+Kiểm thử được thực hiện cục bộ, không có giao dịch thật hoặc truy cập backend thật.
+
+1. HỒI QUY
+- Build 155 gốc: 167/167 PASS, 0 FAIL (chạy lại độc lập).
+- Build 156: 175/175 PASS, 0 FAIL, 0 SKIP (167 hồi quy + 8 bài mới).
+- Cập nhật assertion metadata 156, contract hiển thị Single, popup Assignment.
+- Test hash bảo toàn các phần core được giữ nguyên; chuẩn hóa đúng các phần
+  mở rộng metadata/bridge khi so với hash lịch sử; không xóa test hồi quy.
+- Node 22.16.0; node --test --test-concurrency=1 tests/*.test.js.
+- Log đầy đủ: BUILD156-TEST-OUTPUT.log.
+
+2. KIỂM TRA MỚI (Node VM, networking mock, không phải Foody thật)
+PASS: flatten Single, dedup ID, giữ nguồn chùm và khóa ID xung đột;
+      không chia đều tiền công; xác định COD theo ID liên kết.
+PASS: khoảng cách đúng ngưỡng meter và filter độc lập tức thì;
+      thay đổi filter không tự gửi PICK.
+PASS: một/nhiều ID độc lập gọi Batch engine hiện có; body mock theo ID;
+      ngăn gửi lại khi đang bận.
+PASS: từ chối đơn thuộc chùm, trộn nhóm, ID trùng, đơn đã gán,
+      reservation, ID mất khỏi snapshot trước khi gửi.
+PASS: Assignment một ID hoặc toàn bộ ID qua Batch; subset bị từ chối;
+      không mất assignment pending khi bị từ chối subset.
+PASS: phản hồi hỗn hợp 1 SUCCESS, 1 FAILED, 1 UNKNOWN;
+      tổng thành công chỉ tính đơn đã xác nhận.
+PASS (kiểm tra source): 2 nút chính Assignment, checkbox, footer Single,
+      giao tiếp batch, giữ cơ chế tái sử dụng thẻ.
+PASS: danh sách giả lập 1.000 dòng unique; snapshot lặp lại không phát event.
+
+3. KIỂM TRA KỸ THUẬT
+PASS: node --check cả hai JS, cmp byte-identical.
+PASS: PHP lint server/receive-orders.php.
+PASS: native portable C gunzip (valid/passthrough/truncated/garbage/short/bomb/3 MB).
+PASS: plist parse, project YAML parse, GitHub Actions YAML parse, metadata 156.
+PASS: kiểm tra source Objective-C trong suite (không thay thế compiler Xcode).
+
+4. HIỆU NĂNG
+Một lượt đo Node VM giả lập 1.000 đơn độc lập: 28,42 ms cold snapshot.
+Lần chạy riêng bài test: 37,19 ms. Không phải benchmark iPhone, không kết
+luận CPU, RAM, nhiệt hay FPS. Giữ các cache, render coalescing và card reuse
+của Build 155; không thêm hook, timer refresh hoặc endpoint mới.
+
+5. CHỨC NĂNG CHƯA XÁC MINH / CHẶN
+- Assignment nhận một phần chùm: CHẶN chủ động, chưa có bằng chứng backend.
+- Single nhận riêng thành viên chùm hoặc trộn chùm: CHẶN chủ động.
+- Batch nhiều đơn độc lập và Assignment một/toàn bộ: MOCK PASS, chưa live.
+- Native popup, checkbox, footer, giữ lựa chọn: code + source checks,
+  chưa có UI runtime test; không đánh dấu hoạt động thực tế.
+- Khôi phục metadata tiền/COD mới sau restart: chưa xác minh.
+- Xcode compile / GitHub Actions run / IPA install / iPhone 7 Plus: chưa chạy.
+- Chưa push GitHub; chưa có kết quả giao dịch backend thật.
+
+6. KIỂM TRA TRƯỚC PHÁT HÀNH THẬT
+Chạy GitHub Actions Build IPA trên macOS, xem log Xcode, cài IPA lên thiết bị
+test, kiểm tra page sheet/checkbox/scroll/footer và refresh. Dùng tài khoản
+và môi trường backend được cấp quyền để xác minh khả năng nhận một/multiple
+ID độc lập, toàn bộ Assignment, lỗi hỗn hợp, UNKNOWN và đối soát sau restart.
+Không bật partial group khi chưa có contract/cấp quyền rõ ràng.
+Đo CPU/RAM/nhiệt/FPS trên iPhone 7 Plus với nhiều đơn và refresh liên tục.
+
+KẾT LUẬN: Release candidate Build 156 đủ để đưa vào CI kiểm tra tiếp.
+Không phải bản phát hành được chứng nhận hoạt động hoàn chỉnh trên thiết bị thật.
+
+## Build 156 – Shipping Fee Update
+- Hiển thị shipping_fee riêng từng delivery_order (0 là giá trị hợp lệ; thiếu trường hiển thị Chưa xác định). Không thay thế totalPrice hoặc phân bổ tiền công chùm.
+- Assignment: sắp xếp thẻ và nội dung thông báo theo distanceMeters tăng dần, thiếu khoảng cách xếp cuối; giữ thứ tự ID quyết định và gửi Batch cũ. Tổng lựa chọn là tổng shipping_fee riêng và COD; tổng tiền công chùm vẫn hiển thị riêng.
+- Single: shipping fee riêng là giá chính trên thẻ; tiền công xác nhận hiển thị riêng. Footer tổng shipping fee và COD. Giữ nguyên bộ lọc và tiêu chí sắp xếp giá theo tiền công hiện có.
+- Giữ cơ chế Batch cho nút Single/Assignment một hoặc nhiều đơn hợp lệ; không sửa engine, API, ràng buộc chùm hoặc thuật toán Smart Cluster V2.
+- 177/177 kiểm thử Node.js đạt (175 hồi quy + 2 mới); kiểm tra cú pháp JS, bundle byte-identical. Không biên dịch Xcode, không chạy iOS/backend thật. Partial Assignment và nhận riêng đơn thuộc chùm chưa xác minh vẫn khóa.
